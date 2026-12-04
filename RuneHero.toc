@@ -1,11 +1,11 @@
-## Interface:  110107
+## Interface: 120105
 ## Title: RuneHero
-## Notes: The ultimate runic experience.
+## Notes: The ultimate runic experience. Retail only.
 ## Author: Lowbrow, Triadian, Xeelee
 ## Maintainer: The Sickness
 ## SavedVariables: RuneHero_Saved
-## Version: 2.2.5
+## Version: 4.6.0
 
-RuneHero.xml
-RuneHero.lua
-RuneHero_Options.lua
+Core.lua
+Blade.lua
+Options.lua

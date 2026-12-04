@@ -1,0 +1,117 @@
+Version 4.6.0
+New When to Show option: Always, In Combat Only, In Combat or With a Target, or Always but faded out of combat.
+New Out of Combat Fade slider for the faded mode.
+An unlocked blade always shows so it can be moved.
+
+Version 4.5.0
+Removed the runic power number from the top of the blade. The blade itself still fills with runic power.
+The name of the active proc now shows across the top of the blade while it is up.
+Two procs at once show both names. Can be turned off with the Proc Name option.
+
+Version 4.4.0
+Fixed procs not showing during combat. Midnight hides buff data from addons in combat,
+so RuneHero now also listens to Blizzard's own proc highlight events (the glow on your
+action buttons and the proc art on screen). These keep working in combat.
+Fixed procs alerting after combat ended. Buff data unlocking at the end of a fight now syncs silently.
+/rh procs now shows how each proc was detected and which action buttons are glowing.
+
+Version 4.3.0
+New proc pulse: the blade flares once the moment a tracked proc is gained.
+New proc sounds: each proc has its own sound, picked from built in Blizzard sounds.
+Pulse and sound fire only when a proc is gained, never on refresh or stack, so crit heavy pulls do not spam.
+No alerts for procs already up after a loading screen or spec swap.
+Picking a sound in options plays a preview.
+Proc Glow, Proc Pulse and Proc Sounds each have their own switch.
+New slash command: /rh test plays a sample pulse and sound.
+
+Version 4.2.0
+Proc list verified and updated for patch 12.1.
+Kept: Killing Machine, Rime, Sudden Doom, Crimson Scourge.
+Added: Exterminate (Deathbringer, Frost and Blood), Boiling Point (Blood), Forbidden Knowledge (Unholy).
+Procs now also match by their in game name, so the glow keeps working if Blizzard changes a buff ID.
+Each proc can be turned on or off in the options panel.
+New slash command: /rh procs shows which procs are active right now.
+
+Version 4.1.0
+Rune Pack removed. RuneHero is the Runeblade only.
+Rune Pack settings, slash commands and textures folder removed.
+Leftover Rune Pack settings are cleaned out of your saved file on first load.
+
+Version 4.0.0
+RunePack merged into RuneHero. One addon, one options panel, one set of saved settings.
+The Runeblade and the Rune Pack can each be shown or hidden on their own, or used together.
+Rune Pack textures now live in RuneHero\textures\pack.
+One shared update loop reads runes and runic power once per frame for both displays.
+New slash commands: /rh sword and /rh pack toggle each display, /rh help lists everything.
+/runepack still works and opens the RuneHero options.
+Note: RunePack settings start fresh after the merge, the old RunePack saved file cannot be read by RuneHero.
+
+Version 3.0.1
+Displays now load before the options panel, so a panel error can never hide the blade.
+Added /rh blade <name> and /rh debug.
+
+Version 3.0.0
+Rebuilt for Retail only (Midnight 12.0 and newer).
+All frames now created in Lua. RuneHero.xml, basetemplates.lua and proclist.lua are no longer used.
+Fixed RuneHero.lua loading twice (it was listed in both the TOC and the XML).
+Fixed conflicts with RunePack. Both addons used the same global frame and function names.
+Fixed the runic power bar never showing (its frame had no height).
+Fixed giant blade on fresh installs (default scale was 7).
+Options panel rebuilt with the Retail Settings API. Old dropdown, slider and InterfaceOptions calls removed.
+Proc glow now uses player auras instead of the combat log, which addons can no longer read.
+Proc glow now works with every blade, not just the original Runeblade.
+Runes now sort by recharge time so ready runes sit at the hilt.
+Rune art follows your specialization.
+Secret value safe for Midnight.
+New slash options: /rh lock, /rh unlock, /rh reset.
+
+Version 2.1.2
+Updated better pictures for visual
+
+Version 2.1.1
+Added Rune Pack
+Updated to latest patch 9.2.7
+
+Version 2.1.0
+Updated libs
+
+Version 2.0.0
+Fixed for BFA and Shadowlands
+
+Version 1.5.5
+Fixed 'nil' error when first logging in.
+
+Version 1.5.4
+Updated for patch 8.0.1.
+
+Version 1.5.1
+Added Blood Knight, Corrupted Ashbringer and a different version of Frostmourne as runeblade options.
+
+Version 1.5, project taken over by Xeelee
+Reverted back to a fixed version 1.3.2.
+
+Version 1.4b
+Fixed a bug with saved position settings.
+Reduced memory footprint in the vain hope of fixing the crash some people report.
+
+Version 1.4a, The Lost Hero Brooklyn Skullpion Request Patch
+Added more pretty swords.
+Options are now in the Blizzard interface panel, where they should have been to start with. Most old command line options still work.
+Scaling changed from 1 to 10 into 10 to 200, you might need to readjust.
+Added rotation up, down, left, right.
+Added flipping and mirroring.
+Independent rune placement and directional settings.
+Number can be scaled, moved and colored to suit.
+Settings by account and by character where needed.
+Added user configurable proc list.
+Added prefs for hiding Blizzard's runes.
+OMFG my head hurts....
+
+Version 1.3.3, project taken over by Triadian
+Updated to 3.3.5
+Fixed the overlay gfx which was requested by erm.... I think everyone
+Not sure if I broke it or not but runeframes were being displayed on other non deathknight characters, so I fixed that
+No idea what a prismatic rune is, so I used the default Blizzard death rune icon. I might change this at a later date.
+
+Version 1.3.2
+No idea what was in the previous changelog :P
